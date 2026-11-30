@@ -1,13 +1,13 @@
-SUMMARY="CLI wishlist registry to produce shareable wishlists"
+SUMMARY="CLI wishlist registry to produce shareable wishlists with others"
 DESCRIPTION="\
-A simple CLI based wishlist registry that helps\
-one create wishlist with notes that can be shared."
+A simple CLI based checkbook ledger to help \
+keep track of finances."
 HOMEPAGE="https://github.com/bryceac/wlist"
 COPYRIGHT="2026 Bryce Campbell"
 LICENSE="MIT"
 REVISION="1"
 SOURCE_URI="$HOMEPAGE/archive/refs/tags/v$portVersion.tar.gz"
-CHECKSUM_SHA256="e97688ee54e660ddd5c622e16d5f9c747e3bc343f7b417d3e94fdf58f1be206a"
+CHECKSUM_SHA256="bb1b311e691b1fcb589179fa74c5be17756933d21ce6ed0bd545bebb7485d3a9"
 SOURCE_FILENAME="wlist-$portVersion.tar.gz"
 
 SOURCE_URI_2="https://static.crates.io/crates/aho-corasick/aho-corasick-1.1.5.crate"
